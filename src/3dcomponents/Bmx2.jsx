@@ -5,7 +5,7 @@ import { useBikeConfig } from '../context/bikeConfigContext';
 import { useMemo } from 'react';
 
 export default function BmxModel(props) {
-  const { nodes, materials } = useGLTF('/models/bmx2.glb');
+  const { nodes, materials } = useGLTF('/public/models/bmx2.glb');
   const { frameColor, rimColor, frameTexture } = useBikeConfig();
 
   // Only load the carbon texture when actually needed
@@ -104,4 +104,4 @@ export default function BmxModel(props) {
   )
 }
 
-useGLTF.preload('/models/bmx2.glb')
+useGLTF.preload('/public/models/bmx2.glb')
