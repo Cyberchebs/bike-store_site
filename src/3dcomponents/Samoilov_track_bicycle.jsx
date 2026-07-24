@@ -1,8 +1,8 @@
 // src/3dcomponents/Samoilov_track_bicycle.jsx
-import React, { useMemo } from 'react';
 import { useGLTF, useTexture } from '@react-three/drei';
 import * as THREE from 'three';
-import { useBikeConfig } from '../context/BikeConfigContext';
+import { useBikeConfig } from '../context/bikeConfigContext';
+import { useMemo } from 'react';
 
 export default function TrackModel(props) {
   const { nodes, materials } = useGLTF('/models/samoilov_track_bicycle.glb');

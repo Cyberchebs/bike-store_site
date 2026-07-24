@@ -1,8 +1,8 @@
 // src/3dcomponents/Bmx2.jsx
-import React, { useMemo } from 'react';
 import { useGLTF, useTexture } from '@react-three/drei';
 import * as THREE from 'three';
-import { useBikeConfig } from '../context/BikeConfigContext';
+import { useBikeConfig } from '../context/bikeConfigContext';
+import { useMemo } from 'react';
 
 export default function BmxModel(props) {
   const { nodes, materials } = useGLTF('/models/bmx2.glb');

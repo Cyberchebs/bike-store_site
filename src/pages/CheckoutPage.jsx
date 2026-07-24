@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { Canvas } from '@react-three/fiber';
 import { OrbitControls, Environment } from '@react-three/drei';
 import { MODELS, SWATCHES } from '../constants/bikeData';
-import { useBikeConfig } from '../context/BikeConfigContext';
+import { useBikeConfig } from '../context/bikeConfigContext';
 
 export default function CheckoutPage() {
   const navigate = useNavigate();

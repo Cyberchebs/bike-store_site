@@ -1,7 +1,7 @@
 // src/3dcomponents/Bicycleroadster.jsx
 import { useGLTF, useTexture } from '@react-three/drei';
 import * as THREE from 'three';
-import { useBikeConfig } from '../context/BikeConfigContext';
+import { useBikeConfig } from '../context/bikeConfigContext';
 import { useMemo } from 'react';
 
 export default function RoadsterModel(props) {

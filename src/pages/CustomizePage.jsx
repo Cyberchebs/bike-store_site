@@ -1,7 +1,7 @@
 // src/pages/CustomizePage.jsx
 import { Canvas } from '@react-three/fiber';
 import { OrbitControls, Environment } from '@react-three/drei';
-import { useBikeConfig } from '../context/BikeConfigContext';
+import { useBikeConfig } from '../context/bikeConfigContext';
 import { SWATCHES } from '../constants/bikeData';
 import { useNavigate } from 'react-router-dom';
 

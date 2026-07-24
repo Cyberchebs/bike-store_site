@@ -2,7 +2,7 @@
 import React, { useMemo } from 'react';
 import { useGLTF, useTexture } from '@react-three/drei';
 import * as THREE from 'three';
-import { useBikeConfig } from '../context/BikeConfigContext';
+import { useBikeConfig } from '../context/bikeConfigContext';
 
 export default function MountainModel(props) {
   const { nodes, materials } = useGLTF('/models/mountain_bike.glb');

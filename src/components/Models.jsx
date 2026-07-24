@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { gsap } from 'gsap';
 import { MODELS } from '../constants/bikeData';
 import { Canvas } from '@react-three/fiber';
-import { useBikeConfig } from '../context/BikeConfigContext';
+import { useBikeConfig } from '../context/bikeConfigContext';
 
 export default function Models() {
   const trackRef = useRef(null);
