@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+:root {
+  --paper: #F7F7F5;
+  --ink: #14140F;
+  --red: #E6402C;
+  --steel: #8A8D91;
+  --chrome: #D8DBDE;
+  --graphite: #1B1C1E;
+
+  --font-display: 'Unbounded', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+html::-webkit-scrollbar, 
+body::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  margin: 0;
+}
+
+::selection {
+  background: var(--red);
+  color: var(--paper);
+}
+
+/* ---- Global type defaults ----
+   Kept as plain CSS (not Tailwind utilities) so every h1/p
+   across the site inherits the brand type system automatically. */
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+p {
+  font-family: var(--font-body);
+  line-height: 1.7;
+  margin: 0;
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---- Scroll cue sweep animation ---- */
+@keyframes cue-sweep {
+  0% { left: -100%; }
+  50% { left: 100%; }
+  100% { left: 100%; }
+}
+
+.scroll-cue-line::after {
+  content: '';
+  position: absolute;
+  left: -100%;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--ink);
+  animation: cue-sweep 1.8s ease-in-out infinite;
+}
+
+/* ---- Bike line-art stroke defaults ---- */
+.bike-part path,
+.bike-part circle,
+.bike-part line {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.bike-part.fill-red {
+  fill: var(--red);
+  stroke: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
