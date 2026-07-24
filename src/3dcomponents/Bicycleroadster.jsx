@@ -9,7 +9,7 @@ export default function RoadsterModel(props) {
   const { frameColor, rimColor, frameTexture } = useBikeConfig();
   
 
-  const carbonMap = useTexture('/public/textures/Carbon_Fiber_001_basecolor.jpg');
+  const carbonMap = useTexture('/textures/Carbon_Fiber_001_basecolor.jpg');
 
   useMemo(() => {
     carbonMap.wrapS = carbonMap.wrapT = THREE.RepeatWrapping;

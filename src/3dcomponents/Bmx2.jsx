@@ -9,7 +9,7 @@ export default function BmxModel(props) {
   const { frameColor, rimColor, frameTexture } = useBikeConfig();
 
   // Only load the carbon texture when actually needed
-    const carbonMap = useTexture('/public/textures/Carbon_Fiber_001_basecolor.jpg');
+    const carbonMap = useTexture('/textures/Carbon_Fiber_001_basecolor.jpg');
 
   useMemo(() => {
     if (carbonMap) {

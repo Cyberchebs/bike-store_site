@@ -8,7 +8,7 @@ export default function TrackModel(props) {
   const { nodes, materials } = useGLTF('/models/samoilov_track_bicycle.glb');
   const { frameColor, rimColor, frameTexture } = useBikeConfig();
 
-  const carbonMap = useTexture('/public/textures/Carbon_Fiber_001_basecolor.jpg');
+  const carbonMap = useTexture('/textures/Carbon_Fiber_001_basecolor.jpg');
 
   useMemo(() => {
     carbonMap.wrapS = carbonMap.wrapT = THREE.RepeatWrapping;

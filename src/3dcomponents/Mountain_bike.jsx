@@ -9,7 +9,7 @@ export default function MountainModel(props) {
   const { frameColor, frameTexture } = useBikeConfig();
   // NOTE: rimColor intentionally unused here — see comment below.
 
-  const carbonMap = useTexture('/public/textures/Carbon_Fiber_001_basecolor.jpg');
+  const carbonMap = useTexture('/textures/Carbon_Fiber_001_basecolor.jpg');
 
   useMemo(() => {
     carbonMap.wrapS = carbonMap.wrapT = THREE.RepeatWrapping;
