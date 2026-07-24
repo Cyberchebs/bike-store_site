@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
-import { BikeConfigProvider } from './context/BikeConfigContext';
+import { BikeConfigProvider } from './context/bikeConfigContext';
 
 import Nav from './components/Nav';
 import Hero from './components/Hero';
