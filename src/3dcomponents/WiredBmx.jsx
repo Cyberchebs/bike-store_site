@@ -14,7 +14,7 @@ function Edge({ geometry, color, ...props }) {
 }
 
 export default function BmxWireframe(props) {
-  const { nodes } = useGLTF('/public/models/bmx2.glb');
+  const { nodes } = useGLTF('/models/bmx2.glb');
   const  frameColor  = 'red';
   const groupRef = useRef();
 
@@ -84,4 +84,4 @@ export default function BmxWireframe(props) {
   );
 }
 
-useGLTF.preload('/public/models/bmx2.glb');
+useGLTF.preload('/models/bmx2.glb');
