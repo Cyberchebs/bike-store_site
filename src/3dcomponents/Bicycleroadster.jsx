@@ -90,5 +90,3 @@ export default function RoadsterModel(props) {
     </group>
   )
 }
-
-useGLTF.preload('/models/bicycleroadster.glb')

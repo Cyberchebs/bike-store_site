@@ -98,5 +98,4 @@ const HeroBike = forwardRef((props, ref) => {
     </group>
   )
 })
-useGLTF.preload('/models/bicycle.glb')
 export default HeroBike

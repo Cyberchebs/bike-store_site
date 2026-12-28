@@ -68,5 +68,3 @@ export default function MountainModel(props) {
     </group>
   )
 }
-
-useGLTF.preload('/models/mountain_bike.glb')

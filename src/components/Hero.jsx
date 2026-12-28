@@ -4,7 +4,7 @@ import { Canvas } from '@react-three/fiber';
 import Herobike from '../3dcomponents/Bicycle';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
-export default function Hero() {
+export default function Hero({ assetsReady }) {
   const bikeRef = useRef();
   const eyebrowRef = useRef(null);
   const subRef = useRef(null);
@@ -19,8 +19,10 @@ const [bikeReady, setBikeReady] = useState(false);
     if (instance) setBikeReady(true);
   }, []);
 
-  // intro timeline — unrelated to the bike, keep it running on mount
+  // Start the intro only after the initial 3D asset gate has completed.
   useEffect(() => {
+    if (!assetsReady) return;
+
     const ctx = gsap.context(() => {
       const tl = gsap.timeline({ defaults: { ease: 'power2.out' } });
       tl.to(eyebrowRef.current, { opacity: 1, duration: 0.5 }, 0)
@@ -29,7 +31,7 @@ const [bikeReady, setBikeReady] = useState(false);
         .to(ctaRef.current, { opacity: 1, duration: 0.6 }, 0.85);
     }, heroRef);
     return () => ctx.revert();
-  }, []);
+  }, [assetsReady]);
 
   // scatter/assemble timeline — only runs once the bike parts actually exist
   useEffect(() => {

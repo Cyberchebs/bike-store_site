@@ -83,5 +83,3 @@ export default function BmxWireframe(props) {
     </group>
   );
 }
-
-useGLTF.preload('/models/bmx2.glb');

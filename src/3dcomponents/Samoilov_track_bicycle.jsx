@@ -107,5 +107,3 @@ export default function TrackModel(props) {
     </group>
   )
 }
-
-useGLTF.preload('/models/samoilov_track_bicycle.glb')
